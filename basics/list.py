@@ -56,4 +56,4 @@ print(f"Tea orders sorted by sugar amount: {sorted_tea_orders}") # returns a new
 raw_spice_data = bytearray(b"CINNANON")
 raw_spice_data.replace(b"CINNA", b"CARD") # This return a new bytearray with the specified bytes replaced, but it does not modify the original bytearray in place. To modify the original bytearray, you can use slicing or the extend() method.
 raw_spice_data = raw_spice_data.replace(b"CINNA", b"CARD") # so we need to store the result back to the variable to see the change.
-print(f"bytearray: {raw_spice_data}")
+print(f"bytearray: {raw_spice_data}") 
